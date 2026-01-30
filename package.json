@@ -1,0 +1,22 @@
+{
+  "name": "westecservice",
+  "version": "6.0.0",
+  "description": "Sistema de Gestión para WestecService - Reparación de Equipos",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo 'Aplicación estática lista'",
+    "build": "echo 'No se requiere build - HTML estático'"
+  },
+  "keywords": [
+    "gestión",
+    "reparaciones",
+    "inventario",
+    "facturas"
+  ],
+  "author": "WestecService",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
